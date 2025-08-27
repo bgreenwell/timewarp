@@ -1,0 +1,48 @@
+<svg width="400" height="120" viewBox="0 0 400 120" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .rocky-title {
+        font-family: 'Double Feature', 'Arial Black', 'Helvetica', sans-serif;
+        font-weight: normal;
+        font-size: 52px;
+        letter-spacing: 1px;
+      }
+      .tagline {
+        font-family: 'Arial', sans-serif;
+        font-size: 16px;
+        font-style: italic;
+      }
+      .subtitle {
+        font-family: 'Arial', sans-serif;
+        font-size: 14px;
+      }
+    </style>
+    
+    <!-- Classic red gradient -->
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF0000;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#CC0000;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- White to light gray -->
+    <linearGradient id="whiteGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#EEEEEE;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Drop shadow filter -->
+    <filter id="dropshadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="3" dy="3" stdDeviation="2" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  
+  <!-- Black background -->
+  <rect width="400" height="120" fill="#000000"/>
+  
+  <!-- Main title in Rocky Horror style -->
+  <g filter="url(#dropshadow)">
+    <!-- timewarp all in red -->
+    <text x="200" y="75" class="rocky-title" fill="url(#redGrad)" text-anchor="middle">timewarp</text>
+  </g>
+  
+</svg>
